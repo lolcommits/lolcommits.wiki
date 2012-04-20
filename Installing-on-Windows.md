@@ -1,4 +1,4 @@
-**Note**: This guide is not for cygwin, and assumes you have installed Ruby 1.9.3 via the [one-click installer](http://rubyinstaller.org/).
+**Note**: This guide is not for cygwin, and assumes you have installed Ruby via the [one-click installer](http://rubyinstaller.org/).
 
 ## Ruby Development Kit
 
@@ -13,6 +13,8 @@ You can skip this step if you already have this installed.
 For more information see https://github.com/oneclick/rubyinstaller/wiki/Development-Kit.
 
 ## Installing RMagick and ImageMagick
+
+The following guide is for Ruby 1.9
 
 1. Download **ImageMagick** from here: http://www.imagemagick.org/script/binary-releases.php?ImageMagick=qiv09db6v6k6dl4buj5e2qr9k2#windows e.g. `ImageMagick-6.7.6-6-Q16-windows-dll.exe` at the time of writing
 2. Install to a path **without spaces**. E.g. `C:\ImageMagick`
