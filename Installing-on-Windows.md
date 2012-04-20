@@ -1,4 +1,4 @@
-**Note**: This guide is not for cygwin, and assumes you have installed Ruby via the [one-click installer](http://rubyinstaller.org/).
+**Note**: This guide is not for cygwin, and assumes you have installed Ruby 1.9.3 via the [one-click installer](http://rubyinstaller.org/).
 
 ## Ruby Development Kit
 
