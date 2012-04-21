@@ -23,7 +23,7 @@ The following guide is for Ruby 1.9
 4. Close and reopen Command Prompt to reload your PATH variables (you can run `PATH` or `convert -v` to ensure ImageMagick is there)
 5. Run the following command (replacing the location of ImageMagick on your system if you opted for something different):
 ```
-gem install rmagick --platform=ruby -- --with-opt-lib=C:\ImageMagic\lib --with-opt-include=C:\ImageMagick\include
+gem install rmagick --platform=ruby -- --with-opt-dir=C:\ImageMagick
 ```
 It will take a while to build the native extensions, but it should install it cleanly now.
 
