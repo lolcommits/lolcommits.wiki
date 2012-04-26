@@ -21,3 +21,6 @@ I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or in
 <img width='320' height='240' src="https://p.twimg.com/AqE73M1CMAAerqL.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://p.twimg.com/Aq9T0X9CAAAZ8gW.jpg" />
+<br/>
+<img width='320' height='240' src="http://i.imgur.com/Bmt7D.jpg" />
+&nbsp;
