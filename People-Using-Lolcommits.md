@@ -1,7 +1,10 @@
 # Lolcommits from around the world
 
-I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki here.
+I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki 
+here.
 
+<img width='320' height='240' src="http://i.imgur.com/cBbTH.jpg" />
+&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/fhy3A.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://github.com/mroth/lolcommits/raw/gh-pages/sample2.jpg" />
