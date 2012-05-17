@@ -1,0 +1,2 @@
+### I'm getting images that are plain black, with the commit message over them?
+Your camera may need more time to warm up.  Try adjusting the `LOLCOMMITS_DELAY` variable to add a time delay in seconds.
