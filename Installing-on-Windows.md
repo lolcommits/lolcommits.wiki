@@ -16,7 +16,7 @@ For more information see https://github.com/oneclick/rubyinstaller/wiki/Developm
 
 The following guide is for Ruby 1.9
 
-1. Download **ImageMagick** from here: http://www.imagemagick.org/script/binary-releases.php?ImageMagick=qiv09db6v6k6dl4buj5e2qr9k2#windows e.g. `ImageMagick-6.7.6-6-Q16-windows-dll.exe` at the time of writing
+1. Download **ImageMagick** from here: http://www.imagemagick.org/script/binary-releases.php?ImageMagick=qiv09db6v6k6dl4buj5e2qr9k2#windows e.g. `ImageMagick-6.7.6-6-Q16-windows-dll.exe` at the time of writing. N.b. ImageMagick x64 doesn't build with the rubygem, use the regular release
 2. Install to a path **without spaces**. E.g. `C:\ImageMagick`
 3. Make sure **Add application directory to your system path** and **Install development headers and libraries for C and C++** are checked:
 ![ImageMagick installation](http://i.imgur.com/QlL7a.png)
