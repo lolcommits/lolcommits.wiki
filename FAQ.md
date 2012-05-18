@@ -21,4 +21,8 @@ It should instead read:
       #!/usr/bin/env bash
       source "$HOME/.rvm/scripts/rvm" # or "/etc/rvmrc" if you have a system-wide installation
       rvm use 1.9.3-p194 # or whichever gemset you want to use
+  
+  
+### When it tries to install rmagick as a dependency, I get this error: "Perhaps you should add the directory containing `MagickCore.pc'".
 
+Follow the instructions [here](http://superuser.com/questions/361435/i-have-compiled-imagemagick-on-my-centos-and-rmagick-wont-install) as modified with the correct paths for your machine. For instance, Homebrew installed ImageMagick in /usr/local/Cellar/imagemagick/6.7.5-7/ for this author.
