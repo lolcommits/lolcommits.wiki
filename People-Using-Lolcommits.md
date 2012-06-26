@@ -2,6 +2,7 @@
 
 I'd love to see some amusing lolcommits.  
 Link to your favorite lolcommits or inline them directly in the wiki here.
+&nbsp;
 <img width='320' height='240' src="http://f.cl.ly/items/0y3I3F3x0W1O1S1r0A2g/f1fbe1d2c15.jpg" />
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/AXi8O.jpg" />
