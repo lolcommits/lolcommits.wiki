@@ -50,3 +50,5 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 <img width='320' height='240' src="http://i.imgur.com/ApP5Q.jpg"/>
 &nbsp;
 <img width='320' height='240' src="http://badcheese-images.s3.amazonaws.com/lolcommits-swebb.jpg"/>
+&nbsp;
+<img width='320' height='240' src="https://p.twimg.com/AwXmOGVCAAET_Oy.jpg"/>
