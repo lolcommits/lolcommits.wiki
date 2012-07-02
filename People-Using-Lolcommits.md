@@ -57,3 +57,5 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 <br />
 <img width='320' height='240' src="http://f.cl.ly/items/0i2P1A1S1h171N1T0f0C/4bd10ebb966.jpg" />
 &nbsp;
+<img width='320' height='240' src="http://desmond.yfrog.com/Himg862/scaled.php?tn=0&server=862&filename=y45dw.jpg&xsize=640&ysize=640"/>
+&nbsp;
