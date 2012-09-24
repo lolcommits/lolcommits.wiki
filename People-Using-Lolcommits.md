@@ -61,3 +61,5 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/plye1.jpg" />
 &nbsp;
+<img width='320' height='240' src="https://joindiaspora.s3.amazonaws.com/uploads/images/scaled_full_5a8c2748407593e52707.jpg" />
+&nbsp;
