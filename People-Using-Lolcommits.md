@@ -57,9 +57,11 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 <br />
 <img width='320' height='240' src="http://f.cl.ly/items/0i2P1A1S1h171N1T0f0C/4bd10ebb966.jpg" />
 &nbsp;
-<img width='320' height='240' src="http://desmond.yfrog.com/Himg862/scaled.php?tn=0&server=862&filename=y45dw.jpg&xsize=640&ysize=640"/>
+<img width='320' height='240' src="https://s3.amazonaws.com/uploads.hipchat.com/15359/101261/2jvlw7ovrjbbo52/368d5d76d0a.jpg"/>
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/plye1.jpg" />
+&nbsp;
+<img width='320' height='240' src="https://joindiaspora.s3.amazonaws.com/uploads/images/scaled_full_5a8c2748407593e52707.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://joindiaspora.s3.amazonaws.com/uploads/images/scaled_full_5a8c2748407593e52707.jpg" />
 &nbsp;
