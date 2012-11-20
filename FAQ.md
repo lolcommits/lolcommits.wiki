@@ -26,3 +26,10 @@ It should instead read:
 ### When it tries to install rmagick as a dependency, I get this error: "Perhaps you should add the directory containing `MagickCore.pc'".
 
 Follow the instructions [here](http://superuser.com/questions/361435/i-have-compiled-imagemagick-on-my-centos-and-rmagick-wont-install) as modified with the correct paths for your machine. For instance, Homebrew installed ImageMagick in /usr/local/Cellar/imagemagick/6.7.5-7/ for this author.
+
+
+### How do I customize which directory to save images into?
+
+Set the environment variable `LOLCOMMITS_DIR` when invoking lolcommits. To do this, edit the .git/hooks/post-commit hook to look something like the following:
+
+    LOLCOMMITS_DIR=/path/to/.lolcommits lolcommits --capture
