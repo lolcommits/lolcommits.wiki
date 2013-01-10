@@ -3,7 +3,10 @@
 I'd love to see some amusing lolcommits.  
 Link to your favorite lolcommits or inline them directly in the wiki here.
 <br />
+<a href="http://www.flickr.com/photos/ruxton/sets/72157632484042089/"><img width='320' height='240' src="http://farm9.staticflickr.com/8183/8366797939_63855a9ce5_n.jpg" /></a>
+&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/IVPdK.jpg" />
+&nbsp;
 <img width='320' height='240' src="http://f.cl.ly/items/0y3I3F3x0W1O1S1r0A2g/f1fbe1d2c15.jpg" />
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/AXi8O.jpg" />
@@ -15,23 +18,23 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 <img width='320' height='240' src="https://github.com/mroth/lolcommits/raw/gh-pages/assets/img/sample_old/sample2.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://github.com/mroth/lolcommits/raw/gh-pages/assets/img/sample_old/sample5.jpg" />
-<br/>
+&nbsp;
 <img width='320' height='240' src="https://github.com/mroth/lolcommits/raw/gh-pages/assets/img/sample_old/sample4.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://github.com/mroth/lolcommits/raw/gh-pages/assets/img/sample_old/sample6.jpg" />
-<br/>
+&nbsp;
 <img width='320' height='240' src="https://github.com/mroth/lolcommits/raw/gh-pages/assets/img/sample_old/sample7.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://github.com/mroth/lolcommits/raw/gh-pages/assets/img/sample_old/sample8.jpg" />
-<br/>
+&nbsp;
 <a href="http://github.com/sfsekaran/"><img width='320' height='240' src="http://cl.ly/252S0o1J3x3n1b1k251N/d5f80e4f88a.jpg" /></a>
 &nbsp;
 <a href="http://github.com/codegoblin/"><img width='320' height='240' src="http://cl.ly/2R0u040D2E2k0Y03240B/19bda811539.jpg" /></a>
-<br/>
+&nbsp;
 <img width='320' height='240' src="https://p.twimg.com/AqE73M1CMAAerqL.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://p.twimg.com/Aq9T0X9CAAAZ8gW.jpg" />
-<br/>
+&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/Bmt7D.jpg" />
 &nbsp;
 <img width='320' height='240' src="http://desmond.yfrog.com/Himg808/scaled.php?tn=0&server=808&filename=fxhpf.jpg&xsize=640&ysize=640" />
@@ -55,7 +58,7 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 <img width='320' height='240' src="https://p.twimg.com/AwXmOGVCAAET_Oy.jpg"/>
 &nbsp;
 <img width='320' height='240' src="https://s3.amazonaws.com/bnlng/static/21d9321095c.jpg"/>
-<br />
+&nbsp;
 <img width='320' height='240' src="http://f.cl.ly/items/0i2P1A1S1h171N1T0f0C/4bd10ebb966.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://s3.amazonaws.com/uploads.hipchat.com/15359/101261/2jvlw7ovrjbbo52/368d5d76d0a.jpg"/>
