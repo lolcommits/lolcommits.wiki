@@ -1,5 +1,7 @@
  * *loltext:* default plugin that puts the lolcommits on top of the images.  if you want naked images, disable this.
 
+* *statsd:* used for some basic accounting of how often lolcommits is used.  only sends an occasional UDP packet, with no identifiable data, but if this bothers you, you can disable this plugin.
+
  * *tranzlate:* TRANZLATE YOAR COMMIT_MSG TO LOLSPEKK - do 
    `lolcommits --config -p tranzlate` and set enabled to `true`.
 
