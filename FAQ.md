@@ -33,3 +33,28 @@ Follow the instructions [here](http://superuser.com/questions/361435/i-have-comp
 Set the environment variable `LOLCOMMITS_DIR` when invoking lolcommits. To do this, edit the .git/hooks/post-commit hook to look something like the following:
 
     LOLCOMMITS_DIR=/path/to/.lolcommits lolcommits --capture
+
+### Solved Install imagemagick link to jpeg module error
+
+Make sure you installed Xcode 4.6.x before using homebrew cli to install imagemagick. Then update homebrew
+
+    brew update
+
+When you install imagemagick via homebrew, and show message below,
+
+    Warning: Could not link jpeg. Unlinking...
+    Error: The `brew link` step did not complete successfully
+    The formula built, but is not symlinked into /usr/local
+    You can try again using `brew link jpeg'
+
+follow the Steps,
+
+    brew rm jpeg
+    brew install jpeg
+    brew link --overwrite jpeg
+
+After all, try to install lolcommits again
+
+    [sudo] gem install lolcommits
+
+Try the shell solution [here](https://gist.github.com/clonn/d60544e8eebe978bb537)
