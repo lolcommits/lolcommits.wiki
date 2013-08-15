@@ -80,3 +80,5 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 <img width='320' height='240' src="https://pbs.twimg.com/media/BAE6qiLCYAAjEcL.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://dl.dropboxusercontent.com/u/4269956/7e7712c24bd.jpg" />
+&nbsp;
+<img width='320' height='240' src="http://i.imgur.com/vrmiZK9.jpg" />
