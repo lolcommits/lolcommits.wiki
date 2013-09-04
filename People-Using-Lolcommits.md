@@ -3,6 +3,8 @@
 I'd love to see some amusing lolcommits.  
 Link to your favorite lolcommits or inline them directly in the wiki here.
 <br />
+<img width='320' height='240' src='http://i.imgur.com/ZAzEAsE.jpg' title="Yes, I code like this." />
+&nbsp;
 <img src="http://f.cl.ly/items/2w1H260S14353m0W083z/9297753ea12.jpg" width="320" height="240">
 &nbsp;
 <a href="http://www.flickr.com/photos/ellersseer/8694804521/" title="bec0d621c58 by Dmitry Zhiltsov, on Flickr"><img src="http://farm9.staticflickr.com/8537/8694804521_6440ee097a_n.jpg" width="320" height="240" alt="bec0d621c58"></a>
