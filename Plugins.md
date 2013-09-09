@@ -9,3 +9,9 @@
    * NOTE: if you enable it for another repository, at this current time you may want to copy the yaml credentials so twitter does not de-authorize the connection.  Unless you plan to use 1 twitter account per repository.  (in $HOME/.lolcommits/$REPOSITORY_NAME/config.yml)
 
  * *uploldz:* Upload your lolcommits to a remote server via `POST` request for central storage and/or more lolz. The request will include the image under the key `file`, and the repository it came from under `repo`. Useful for teams who want to share their lolcommits with each other! To enable, run `lolcommits --config -p uploldz`, set `endpoint` to the URL of where you want to send them, and set `enabled` to `true`.
+
+## How to disable a plugin:
+
+* `lolcommits --config`
+* `Name of plugin to configure:` type `loltext` (for example) and hit enter
+* `enabled:` type `false` to disable and hit enter
