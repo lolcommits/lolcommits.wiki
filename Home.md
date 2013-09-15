@@ -1,4 +1,4 @@
-Welcome to the lolcommits wiki!
+Welcome to the lolcommits wiki!  Click the links below to jump into a topic.
 
 * [Frequently Asked Questions](https://github.com/mroth/lolcommits/wiki/FAQ)
 * [Installing on Windows](https://github.com/mroth/lolcommits/wiki/Installing-on-Windows)
