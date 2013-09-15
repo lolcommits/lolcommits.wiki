@@ -1,6 +1,6 @@
 Welcome to the lolcommits wiki!
 
-### Pages
+### Docs
 
 * [Frequently Asked Questions](https://github.com/mroth/lolcommits/wiki/FAQ)
 * [[Plugins]]
