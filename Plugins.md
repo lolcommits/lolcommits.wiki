@@ -29,7 +29,7 @@ Then on your next commit, you'll be asked to open your browser to generate a new
 
 ### dot_com
 
-[lolcommits.com](http://www.lolcommits.com) acts as a hosted lolcommit gallery for multiple repositories! You can signup for free via GitHub authentication.  After signing up, click 'New Repo' to create a new repository gallery, then configure the lolcommits gem with:
+[lolcommits.com](http://www.lolcommits.com) is web app hosting lolcommit images for multiple repositories! You can signup for free via GitHub authentication.  After signing up, click 'New Repo' to create a new repository, then configure the lolcommits gem with:
 
     lolcommits --config --plugin dot_com
     enabled: <true>
