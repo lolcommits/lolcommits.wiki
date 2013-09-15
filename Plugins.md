@@ -21,7 +21,7 @@ The default plugin that overlays your git commit message onto the lolcommit capt
 
 Sends your commit images and messages to a Twitter account. To enable run:
 
-    lolcommits --config -p twitter` and set enabled to `true`
+    lolcommits --config -p twitter
 
 Then on your next commit, you'll be asked to open your browser (with a secure link showing a PIN), and then enter this pin to authenticate.  Doing so, saves the Twitter access_key and token to your lolcommits config file.
 
