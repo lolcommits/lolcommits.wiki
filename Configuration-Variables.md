@@ -1,8 +1,7 @@
-lolcommits has some options for additional lulz.  You can enable via
-environment variables.
+lolcommits has some options for additional lulz.  You can enable via environment variables.
 
- * Set webcam device on mac - set `LOLCOMMITS_DEVICE` environment variable.
- * Set delay persistently (for slow to warmup webcams) - set
-   `LOLCOMMITS_DELAY` var to time in seconds.
- * Set font file location - set `LOLCOMMITS_FONT` environment variable.
- * Fork lolcommits runner - set `LOLCOMMITS_FORK` environment variable (causes capturing command to fork to a new process, speedily returning you to your terminal).
+ * `LOLCOMMITS_DEVICE` set a webcam device (**mac-only**)
+ * `LOLCOMMITS_ANIMATE` (seconds) set time for capturing an animated gif (**mac-only**)
+ * `LOLCOMMITS_DELAY` (seconds) set delay persistently (for slow webcams to warmup)
+ * `LOLCOMMITS_FONT` set font file location for lolcommit text
+ * `LOLCOMMITS_FORK` fork the lolcommits runner (causes command to fork to a new process for capturing, speedily returning you to your terminal).
