@@ -1,11 +1,11 @@
-Lolcommits currently has **6 plugins** that (when enabled) perform additional work on your lolcommit image after capturing.  To see a list of the available plugins or configure them use the following commands:
+Lolcommits currently has **6 plugins** that (when enabled) perform additional work on your lolcommit image after capturing.  To list or configure the available plugins use the following commands:
 
     lolcommits --plugins
     lolcommits --config
     # OR
     lolcommits --config -p plugin_name
 
-Set the enabled flag to `true` or `false` to turn a plugin *ON* or *OFF*.  You can always check the current lolcommits configuration file (per repository and stored at ~/.lolcommits/repo_name/config.yml) with this command;
+Set the enabled flag to `true` or `false` to turn a plugin *ON* or *OFF*.  You can always check the current lolcommits configuration file (per repository and stored at $HOME/.lolcommits/$REPOSITORY_NAME/config.yml) with this command:
 
     lolcommits --show-config
     # OR
@@ -15,38 +15,48 @@ And now... the plugins!
 
 ### loltext
 
-This is the default plugin that puts the git commit message on top your lolcommit images.  If you want naked images, disable this.
+The default plugin that overlays your git commit message onto the lolcommit capture.  If you want naked images, disable this.
 
 ### twitter
 
-Sends your commit images and messages to Twitter. To enable run:
+Sends your commit images and messages to a Twitter account. To enable run:
 
     lolcommits --config -p twitter` and set enabled to `true`
 
-Then on your next, you will be asked to open your browser (with the link shown), and then enter the pin to authenticate with Twitter.  This saves the access_key and token to your lolcommits config file.
+Then on your next commit, you'll be asked to open your browser (with a secure link showing a PIN), and then enter this pin to authenticate.  Doing so, saves the Twitter access_key and token to your lolcommits config file.
 
-*NOTE*: if you enable it for another repository, at this current time you may want to copy the yaml credentials so twitter does not de-authorize the connection.  Unless you plan to use 1 twitter account per repository.  (in $HOME/.lolcommits/$REPOSITORY_NAME/config.yml)
+*NOTE*: if you enable this plugin for another repository you may want to copy the yaml credentials too (so Twitter does not de-authorize the connection).
 
 ### dot_com
 
-TBA.
+[lolcommits.com](http://www.lolcommits.com) acts as a hosted lolcommit gallery for multiple repositories! You can signup for free via GitHub authentication.  After signing up, click 'New Repo' to create a new repository gallery, then configure the lolcommits gem with:
+
+    lolcommits --config --plugin dot_com
+    enabled: <true>
+    api_key: <your lolcommits.com api key>
+    api_secret: <your lolcommits.com api secret>
+    repo_id: <repo external id>  
 
 ### tranzlate 
 
-TRANZLATE YOAR COMMIT_MSG TO LOLSPEKK to enable:
+TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - CAN HAZ ENABLEZ WITH:
 
     lolcommits --config -p tranzlate` and set enabled to `true
 
 ### uploldz
 
-Upload your lolcommits to a remote server via an HTTP `POST` request for central storage and/or more lolz.
+Uploads your lolcommits to any remote server with an HTTP `POST` request.  For central storage and/or more lolz.
 
 The request will include the image under the key `file`, and the repository it came from under `repo`. Useful for teams who want to share their lolcommits with each other! To enable, run:
 
     lolcommits --config -p uploldz
 
-Set an `endpoint` (the URL of where you want to send the POST request) and `enabled` to `true`.
+Set an `endpoint` (the URL of where you want to send the POST requests) and `enabled` to `true`.
 
 ### lolsrv
 
-TBA.
+[lolsrv](https://github.com/eteubert/lolsrv) is a small Rest-ful Sinatra app you can host to show off your lolcommits.  It uses mongodb and can be easily hosted on Heroku.  Configure the plugin to upload and sync with the following:
+
+    lolcommits --config -p lolsrv
+
+Specify the server's host name (e.g. http://mylolsrv.com), and set `enabled` to `true`.
