@@ -1,4 +1,4 @@
-lolcommits has some options for additional lulz.  You can enable via environment variables.
+lolcommits has some options for additional lulz.  Enable these via the following environment variables;
 
  * `LOLCOMMITS_DEVICE` set a webcam device **mac-only**
  * `LOLCOMMITS_ANIMATE` (in seconds) set time for capturing an animated gif **mac-only**
