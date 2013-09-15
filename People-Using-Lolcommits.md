@@ -83,8 +83,6 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 &nbsp;
 <img width='320' height='240' src="https://pbs.twimg.com/media/BAE6qiLCYAAjEcL.jpg" />
 &nbsp;
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/4269956/7e7712c24bd.jpg" />
-&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/vrmiZK9.jpg" />
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/c76n78Z.jpg" />
@@ -95,6 +93,6 @@ Link to your favorite lolcommits or inline them directly in the wiki here.
 &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/UlcopT1.jpg' />
 &nbsp;
-<img width="320" height="240" src="https://www.dropbox.com/s/vja5ftow6yhoeaa/a5729dc8518.jpg" />
-&nbsp;
 <img width='320' height='240' src='http://i.imgur.com/jEcvQPI.jpg' />
+&nbsp;
+<img width='320' height='240' src='https://github-camo.global.ssl.fastly.net/5ecd9dba185283d019e23d241ac3cb26bc9bf4a5/687474703a2f2f63646e322e7573612e6275676c65626c6f67732e636f6d2f626c6f67732f3030302f3030302f3030332f64653065623961613639352e676966' />
