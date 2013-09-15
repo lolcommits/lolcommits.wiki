@@ -5,9 +5,11 @@ Lolcommits has several plugins that perform additional work on your lolcommit im
     # OR
     lolcommits --config -p plugin_name
 
-Set the enabled flag to true or false to turn a plugin on or off.  You can always check the current lolcommits configuration file for your repository (stored at ~/.lolcommits/repo_name/config.yml) with this command;
+Set the enabled flag to `true` or `false` to turn a plugin ON or OFF.  You can always check the current lolcommits configuration file for your repository (stored at ~/.lolcommits/repo_name/config.yml) with this command;
 
     lolcommits --show-config
+    # OR
+    lolcommits -sc
 
 ### loltext
 
@@ -39,9 +41,3 @@ The request will include the image under the key `file`, and the repository it c
     lolcommits --config -p uploldz
 
 Set an `endpoint` (the URL of where you want to send the POST request) and `enabled` to `true`.
-
-### Disabling Plugins
-
-* `lolcommits --config`
-* `Name of plugin to configure:` type `loltext` (for example) and hit enter
-* `enabled:` type `false` to disable and hit enter
