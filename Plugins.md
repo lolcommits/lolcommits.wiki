@@ -39,7 +39,7 @@ Then on your next commit, you'll be asked to open your browser to generate a new
 
 ### tranzlate 
 
-TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - CAN HAZ ENABLEZ WITH:
+TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - U CAN HAZ ENABLEZ WITH:
 
     lolcommits --config -p tranzlate` and set enabled to `true
 
