@@ -23,7 +23,7 @@ Sends your commit images and messages to a Twitter account. To enable run:
 
     lolcommits --config -p twitter
 
-Then on your next commit, you'll be asked to open your browser (with a secure link showing a PIN), and then enter this pin to authenticate.  Doing so, saves the Twitter access_key and token to your lolcommits config file.
+Then on your next commit, you'll be asked to open your browser to generate a new authentication PIN. Enter the pint when prompted.  The plugin then saves a Twitter access_key and token to your lolcommits config file.
 
 *NOTE*: if you enable this plugin for another repository you may want to copy the yaml credentials too (so Twitter does not de-authorize the connection).
 
