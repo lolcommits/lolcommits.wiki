@@ -1,7 +1,5 @@
 Welcome to the lolcommits wiki!
 
-### Docs
-
 * [Frequently Asked Questions](https://github.com/mroth/lolcommits/wiki/FAQ)
 * [[Plugins]]
 * [Installing on Windows](https://github.com/mroth/lolcommits/wiki/Installing-on-Windows)
