@@ -1,4 +1,4 @@
-Welcome to the lolcommits wiki!  Click the links below to jump into a topic.
+Welcome to the lolcommits wiki!  Click the links below to jump to a topic.
 
 ### General
 
