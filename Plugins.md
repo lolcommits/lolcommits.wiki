@@ -45,7 +45,7 @@ TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - U CAN HAZ ENABLEZ WITH:
 
 ### uploldz
 
-Uploads your lolcommits to any remote server with an HTTP `POST` request.  For central storage and/or more lolz.
+Uploads your lolcommits to any remote server with an HTTP POST request.  For central storage and/or more lolz.
 
 The request will include the image under the key `file`, and the repository it came from under `repo`. Useful for teams who want to share their lolcommits with each other! To enable, run:
 
