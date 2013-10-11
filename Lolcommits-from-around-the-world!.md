@@ -1,6 +1,6 @@
 I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki here.
 
-
+<img width='320' height='240' src='http://farm8.staticflickr.com/7378/10213630734_17d59a3482.jpg' title="naaaaaa" /> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/ZAzEAsE.jpg' title="Yes, I code like this." />
 &nbsp;
 <img src="http://f.cl.ly/items/2w1H260S14353m0W083z/9297753ea12.jpg" width="320" height="240">
