@@ -7,7 +7,7 @@ lolcommits has some options for additional lulz. You can enable these via enviro
 * `LOLCOMMITS_FORK` fork lolcommit runner (capture command forks to a new process, speedily returning you to your terminal)                         
 * `LOLCOMMITS_STEALTH` disable notification messages at commit time                                                                                 
                                                                                                                                                     
-Or they can be enabled via the following command line arguments in the capture command (located in your repositories `.git/hooks/post-commit` file).
+Or they can be enabled via the following command line arguments in the capture command (located in your repository's `.git/hooks/post-commit` file).
                                                                                                                                                     
 * `--device=DEVICE`                                                                                                                                 
 * `--animate=SECONDS`                                                                                                                               
