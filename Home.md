@@ -13,4 +13,4 @@ Welcome to the lolcommits wiki!  Click the links below to jump to a topic.
 ### Configuration
 
 * [[Configuring Plugins]]
-* [[Available Environment Variables]]
+* [[Configure Commit Capturing]]
