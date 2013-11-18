@@ -14,4 +14,11 @@ Or they can be set via the following arguments in the capture command (located i
 * `--delay=SECONDS` or `-w SECONDS`                                                                                                
 * `--font=FONT_PATH` or `-f FONT_PATH`                                                                                             
 * `--fork`                                                                                                                         
-* `--stealth`                                                                                                                      
+* `--stealth`           
+
+**NOTE**: Any extra arguments you pass with the --enable command are auto-appended to the git-commit capture command. For example;                    
+                                                                                                                                                       
+    lolcommits --enable --delay=5 --animate=4 --fork                                                                                                   
+                                                                                                                                                       
+Will configure capturing of an animated gif (4 secs) after a 5 sec delay in a forked process. See the section below for more capture configuration variables.                                                                                                                                                 
+                                                                                                                                                                                                                                                                  
