@@ -97,3 +97,5 @@ I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or in
 <img width='320' height='240' src='http://i.imgur.com/jEcvQPI.jpg' />
 &nbsp;
 <a href="http://www.flickr.com/photos/ryankanno/sets/72157633409064236/"><img width='320' height='240' src='http://farm9.staticflickr.com/8261/8704703030_eec08a44c9_o.jpg' /></a>
+<img width='320' height='240' src='https://dl.dropboxusercontent.com/u/19285743/38b898bb361.jpg' />
+&nbsp;
