@@ -9,7 +9,7 @@ lolcommits has some capture options for additional lulz. You can enable these vi
                                                                                                                                    
 Or they can be set via the following arguments in the capture command (located in your repository's `.git/hooks/post-commit` file).
                                                                                                                                    
-* `--device=DEVICE` or `-d DEVICE`                                                                                                 
+* `--device=DEVICE` or `-d DEVICE` (mac/linux only)                                                                                            
 * `--animate=SECONDS` or `-a SECONDS`                                                                                              
 * `--delay=SECONDS` or `-w SECONDS`                                                                                                
 * `--font=FONT_PATH` or `-f FONT_PATH`                                                                                             
@@ -20,5 +20,6 @@ Or they can be set via the following arguments in the capture command (located i
                                                                                                                                                        
     lolcommits --enable --delay=5 --animate=4 --fork                                                                                                   
                                                                                                                                                        
-Will configure capturing of an animated gif (4 secs) after a 5 sec delay in a forked process. See the section below for more capture configuration variables.                                                                                                                                                 
-                                                                                                                                                                                                                                                                  
+This will configure capturing of an animated gif (4 secs) after a 5 sec delay in a forked process. See the section below for more capture configuration variables.                                                                                                                                                 
+
+**NOTE**: Use the `--devices` argument to see a list of available attached camera devices (mac only)                                                                                                                                                                                                                                                                     
