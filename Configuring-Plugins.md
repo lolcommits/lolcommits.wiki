@@ -3,9 +3,13 @@ Lolcommits currently has **6 plugins** that (when enabled) perform additional wo
     lolcommits --plugins
     lolcommits --config
     # OR
-    lolcommits --config -p plugin_name
+    lolcommits --config -p plugin-name
 
-Set the enabled flag to `true` or `false` to turn a plugin *ON* or *OFF*.  You can always check the current lolcommits configuration file (per repository and stored at $HOME/.lolcommits/$REPOSITORY_NAME/config.yml) with this command:
+Set the enabled flag to `true` or `false` to turn a plugin *ON* or *OFF*.  
+
+**NOTE**: You **must** answer `true`/`false` (or `yes`/`no`) for the plugin's `enabled` option to be set correctly.  Anything other than `true` or `yes` will cause the plugin to remain *disabled*.
+
+You can always check the current lolcommits configuration file (per repository and stored at $HOME/.lolcommits/$REPOSITORY_NAME/config.yml) with this command:
 
     lolcommits --show-config
     # OR
@@ -23,7 +27,7 @@ Sends your commit images and messages to a Twitter account. To enable run:
 
     lolcommits --config -p twitter
 
-Then on your next commit, you'll be asked to open your browser to generate a new authentication PIN. Enter the PIN when prompted.  This saves a Twitter access_key and token to your lolcommits config file.
+You'll be asked to open your browser to generate a new authentication PIN. Enter the PIN when prompted. This saves a Twitter access_key and token to your lolcommits config file.  Your next lolcommits will be tweeted.
 
 *NOTE*: if you enable this plugin for another repository you may want to copy the yaml credentials too (so Twitter does not de-authorize the connection).
 
