@@ -66,3 +66,13 @@ Set an `endpoint` (the URL of where you want to send the POST requests) and `ena
     lolcommits --config -p lolsrv
 
 Specify the server's host name (e.g. http://mylolsrv.com), and set `enabled` to `true`.
+
+### lol_yammer
+
+[Yammer](https://about.yammer.com) provides collaboration software that empowers employees to be more productive and successful, making it easier to take on any business challenge.
+
+Post status to your Yammer organization with the commit message and lolcommit image.
+
+    lolcommits --config -p yammer
+
+You will be asked to open a URL in your browser. This will take you to Oauth page in Yammer. Allow the app and copy the `code` param when redirected to localhost, then paste it in the prompt.
