@@ -9,7 +9,7 @@ You can easily enable lolcommits across all your local Git repos (and any repos 
     # copy the post-commit hook from any existing lolcommits enabled repo
     cp [path/to/lolcommit-enabled-repo]/.git/hooks/post-commit ~/.git_template/hooks/
 
-    # navigate to all existing local repos on your machine and type
+    # navigate to all existing local repos on your machine and run
     git init
 
 The template and post-commit hook will be applied to existing repos (and any newly cloned or initialized repos). For more information on `git init` and the `init.templatedir` setting take a look at the [Git docs](http://www.git-scm.com/docs/git-init).
