@@ -45,7 +45,7 @@ From the top menu, click 'New Repo' (and give your repository a name). Then clic
     api_secret: [API Secret]
     repo_id: [Repo External Id]
 
-Now all future lolcommits in this repo will be uploaded to the [lolcommits-dot-com (http://lolcommits-dot-com.herokuapp.com) app. The app itself has been open-sourced and lives on [GitHub](https://github.com/kenmazaika/lolcommit-server).
+Now all future lolcommits in this repo will be uploaded to the [lolcommits-dot-com](http://lolcommits-dot-com.herokuapp.com) app. The app itself has been open-sourced and lives on [GitHub](https://github.com/kenmazaika/lolcommit-server), pull-requests are welcome!
 
 ### tranzlate 
 
