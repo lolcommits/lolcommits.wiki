@@ -1,16 +1,16 @@
-### I'm getting dark (or blackened) images on every commit?
+### Help! I'm getting darkened images on every commit!
 
 Getting images like [this](https://cloud.githubusercontent.com/assets/1588753/3975460/40a20100-2809-11e4-8483-04f12818869b.jpg)? Your camera probably needs more time to warm up. Try using the `--delay` setting in your lolcommits hook or the `LOLCOMMITS_DELAY` env var with a number of seconds (e.g. try 2,3 or 5). Your lolcommits post-commit hook lives in `/path/to/your/repo/.git/hooks/post-commit`.
 
 If you're not happy with the extra wait time, try using the `--fork` or `LOLCOMMITS_FORK` env var to perform the capture in a background process. Check our [[Configure Commit Capturing]] page for more information on these settings.
 
 
-### How do I customize which device is used on Linux?
+### How do I customize which capture device is used on Linux?
 
 Simply use the --device option (or `LOLCOMMITS_DEVICE` env var). This will be passed directly to the `device` argument on the `mplayer` command.
 
 
-### How can I get it to work with RVM?
+### How can I get lolcommits to work with RVM?
 
 For now, you'll have to open up .git/hooks/post-commit and edit it manually after enabling lolcommits for each project.  Where it currently reads:
 
