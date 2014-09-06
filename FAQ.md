@@ -1,17 +1,17 @@
-### I'm getting images that are plain black, with the commit message over them?
-Your camera may need more time to warm up.  Try adjusting the `LOLCOMMITS_DELAY` variable to add a time delay in seconds.
+### I'm getting dark (or blackened) images on every commit?
+
+Getting images like [this](https://cloud.githubusercontent.com/assets/1588753/3975460/40a20100-2809-11e4-8483-04f12818869b.jpg)? Your camera probably needs more time to warm up. Try using the `--delay` setting in your lolcommits hook or the `LOLCOMMITS_DELAY` env var with a number of seconds (e.g. try 2,3 or 5). Your lolcommits post-commit hook lives in `/path/to/your/repo/.git/hooks/post-commit`.
+
+If you're not happy with the extra wait time, try using the `--fork` or `LOLCOMMITS_FORK` env var to perform the capture in a background process. Check our [[Configure Commit Capturing]] page for more information on these settings.
+
 
 ### How do I customize which device is used on Linux?
-There is not currently an option for this, but it's pretty easy to change the code.  Open `lib/lolcommits.rb` and find the `mplayer` command.  It should look like:
 
-      _, r, _ = Open3.popen3("mplayer -vo jpeg:outdir=#{tmpdir} -frames #{frames} tv://")
+Simply use the --device option (or `LOLCOMMITS_DEVICE` env var). This will be passed directly to the `device` argument on the `mplayer` command.
 
-Add the `-tv device=<device>` option.  So, if you wanted it to use `/dev/video1`, you would make it look something like:
 
-      _, r, _ = Open3.popen3("mplayer -vo jpeg:outdir=#{tmpdir} -tv device=/dev/video1 -frames #{frames} tv://")
-  
-  
 ### How can I get it to work with RVM?
+
 For now, you'll have to open up .git/hooks/post-commit and edit it manually after enabling lolcommits for each project.  Where it currently reads:
 
       #!/bin/sh
@@ -34,26 +34,23 @@ Set the environment variable `LOLCOMMITS_DIR` when invoking lolcommits. To do th
 
     LOLCOMMITS_DIR=/path/to/.lolcommits lolcommits --capture
 
+
 ### Solved Install imagemagick link to jpeg module error
 
-Make sure you installed Xcode 4.6.x before using homebrew cli to install imagemagick. Then update homebrew
-
-    brew update
-
-When you install imagemagick via homebrew, and show message below,
+To avoid this make sure you have installed Xcode 4.6.x before using HomeBrew to install ImageMagick. If you do get a message like this;
 
     Warning: Could not link jpeg. Unlinking...
     Error: The `brew link` step did not complete successfully
     The formula built, but is not symlinked into /usr/local
     You can try again using `brew link jpeg'
 
-follow the Steps,
+follow these steps to resolve,
 
     brew rm jpeg
     brew install jpeg
     brew link --overwrite jpeg
 
-After all, try to install lolcommits again
+After that, try to install lolcommits again
 
     [sudo] gem install lolcommits
 
