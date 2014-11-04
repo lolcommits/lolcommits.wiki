@@ -14,4 +14,4 @@ You can easily enable lolcommits across all your local Git repos (and any repos 
 
 The template and post-commit hook will be applied to existing repos (and any newly cloned or initialized repos). For more information on `git init` and the `init.templatedir` setting take a look at the [Git docs](http://www.git-scm.com/docs/git-init).
 
-We prefer to use the existing template mechanism in Git to do this, rather than bake some extra command for these steps into the lolcommits gem.
+We prefer to use git templates to achieve this (it's what they are there for). They provide a standard cross-platform way to apply default hooks across multiple repos, and we don't want to reinvent that within the lolcommits gem.
