@@ -1,10 +1,10 @@
 ### Requirements
 
-* Git
-* Ruby
-* Ruby Development Kit
-* Imagemagick
-* Rmagick (a Ruby Gem)
+* [Git](#Git)
+* [Ruby](#Ruby)
+* [Ruby Development Kit](#Ruby Development Kit)
+* [ImageMagick](ImageMagick)
+* [Rmagick](#Rmagick) (a Ruby Gem)
 
 **Note**: This guide is not for cygwin, and assumes you have installed Ruby via the [one-click installer](http://rubyinstaller.org/). These steps are known to work with Windows 7 and 8 (x86 32-bit) and (x64 64-bit).
 
@@ -29,7 +29,7 @@ After installing Ruby, you'll need the [Ruby Development Kit](http://rubyinstall
 
 For more information or troubleshooting see https://github.com/oneclick/rubyinstaller/wiki/Development-Kit.
 
-### Installing ImageMagick
+### ImageMagick
 
 1. Download **ImageMagick** from [here](http://ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/) e.g. `ImageMagick-6.8.0-3-Q16-windows-dll.exe`. **NOTE**: At the time of writing this _older version_ of ImageMagick is known to work with the latest Rmagick gem on Windows. Ymmv with newer or different versions of ImageMagick and the Rmagick gem.
 2. Install to a specific path **without spaces**. e.g. `C:\ImageMagick`
@@ -37,7 +37,7 @@ For more information or troubleshooting see https://github.com/oneclick/rubyinst
 ![ImageMagick installation](http://i.imgur.com/QlL7a.png)
 4. Close and reopen your command prompt to reload your PATH variables (you can run `PATH` or `convert -v` to ensure ImageMagick is there)
 
-### RMagick
+### Rmagick
 
 Run the following command. Replace the location of ImageMagick on your system if you opted for something different above:
 ```
