@@ -31,18 +31,11 @@ For more information or troubleshooting see https://github.com/oneclick/rubyinst
 
 ### ImageMagick
 
-1. Download **ImageMagick** from [here](http://ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/) e.g. `ImageMagick-6.8.0-3-Q16-windows-dll.exe`. **NOTE**: At the time of writing this _older version_ of ImageMagick is known to work with the latest Rmagick gem on Windows. Ymmv with newer or different versions of ImageMagick and the Rmagick gem.
+1. Download **ImageMagick** from [here](http://ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/) e.g. `ImageMagick-6.8.0-3-Q16-windows-dll.exe`. **NOTE**: At the time of writing this _older version_ of ImageMagick is known to work with the MiniMagick gem on Windows. Ymmv with newer or different versions of ImageMagick and the MiniMagick gem.
 2. Install to a specific path **without spaces**. e.g. `C:\ImageMagick`
 3. Make sure **Add application directory to your system path** and **Install development headers and libraries for C and C++** are checked like so;
 ![ImageMagick installation](http://i.imgur.com/QlL7a.png)
 4. Close and reopen your command prompt to reload your PATH variables (you can run `PATH` or `convert -v` to ensure ImageMagick is there)
-
-### Rmagick
-
-Run the following command. Replace the location of ImageMagick on your system if you opted for something different above:
-```
-gem install rmagick --platform=ruby -- --with-opt-dir=C:\ImageMagick
-```
 
 If you run into any issues, copy your error and Google around.
 
