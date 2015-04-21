@@ -10,7 +10,7 @@
 
 ### Git
 
-First, please ensure you have [git](http://git-scm.com/downloads) installed and working. The `git` command should be available in your command prompt. Type `git --version` to check the version.
+First, please ensure you have [git](http://git-scm.com/downloads) installed and working. The `git` command should be available in your command prompt. Type `git --version` to check the install worked.
 
 ### Ruby
 
