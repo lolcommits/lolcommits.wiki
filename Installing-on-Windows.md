@@ -18,7 +18,7 @@ There are many ways to install Ruby on Windows. To get up and running quickly we
 
 ### Ruby Development Kit
 
-After installing Ruby, you'll need the [Ruby Development Kit](http://rubyinstaller.org/downloads/). This provides extra libraries and modules necessary for installing some Ruby gems with C bindings. We'll need this for the Rmagick Ruby gem (a dependency of lolcommits).
+After installing Ruby, you'll need the [Ruby Development Kit](http://rubyinstaller.org/downloads/). This provides extra libraries and modules necessary for installing some Ruby gems with C bindings. We'll need this for some of lolcommits dependencies.
 
 1. Grab the Ruby Development Kit from [here](http://rubyinstaller.org/downloads/)
 2. Unpack it somewhere (e.g. `C:\RubyDevKit`)
