@@ -14,7 +14,9 @@ First, please ensure you have [git](http://git-scm.com/downloads) installed and 
 
 ### Ruby
 
-There are many ways to install Ruby on Windows. To get up and running quickly we recommend the [one-click installer](http://rubyinstaller.org). Download and run the installer following the prompts to complete the installation. Close and then re-open your command prompt and type `ruby -v` to check the install worked OK.
+There are many ways to install Ruby on Windows. To get up and running quickly we recommend the [one-click installer](http://rubyinstaller.org). Make sure you choose a Ruby version that has a corresponding Ruby Development Kit available (see below). 
+
+Download and run the installer following the prompts to complete the installation. Close and then re-open your command prompt and type `ruby -v` to check the install worked.
 
 ### Ruby Development Kit
 
