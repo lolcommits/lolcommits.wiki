@@ -1,10 +1,9 @@
 ### Requirements
 
 * [Git](#git)
+* [ImageMagick](#imagemagick)
 * [Ruby](#ruby)
 * [Ruby Development Kit](#ruby-development-kit)
-* [ImageMagick](#imagemagick)
-* [Rmagick](#rmagick) (a Ruby Gem)
 
 **Note**: This guide is not for cygwin, and assumes you have installed Ruby via the [one-click installer](http://rubyinstaller.org/). These steps are known to work with Windows 7 and 8 (x86 32-bit) and (x64 64-bit).
 
