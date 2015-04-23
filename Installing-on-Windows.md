@@ -38,9 +38,6 @@ After installing Ruby, you'll need the [Ruby Development Kit](http://rubyinstall
 For more information or troubleshooting see https://github.com/oneclick/rubyinstaller/wiki/Development-Kit.
 
 
-
-If you run into any issues, copy your error and Google around.
-
 ### Lolcommits
 
 Woo, that's it! All the prerequisites have been taken care of. Now all you need to do is install lolcommits and enable it in your own git repo.
@@ -50,3 +47,7 @@ gem install lolcommits
 cd C:\your_repo
 lolcommits --enable
 ```
+
+**Note**: For any of steps above, re-opening your command prompt may not refresh your PATH environment variable on some versions of Windows, and a full restart may be required.
+
+If you run into any issues, copy your error and Google around.
