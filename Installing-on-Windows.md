@@ -5,7 +5,7 @@
 * [Ruby](#ruby)
 * [Ruby Development Kit](#ruby-development-kit)
 
-**Note**: This guide is not for cygwin, and assumes you have installed Ruby via the [one-click installer](http://rubyinstaller.org/). These steps are known to work with Windows 7 and 8 (x86 32-bit) and (x64 64-bit).
+**Note**: This guide is not for cygwin, and assumes you have installed Ruby via the [one-click installer](http://rubyinstaller.org/). These steps are known to work with 32/64 bit versions of Windows 7, 8, 8.1 and 10 (tech-preview).
 
 ### Git
 
