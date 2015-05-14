@@ -1,5 +1,6 @@
 I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki here.
 
+![Minor fix.](http://i.imgur.com/6pM6fDt.jpg)
 <img width='320' height='240' src='http://i.imgur.com/x2TYLnB.jpg?1' title="Opsss, i changed unicorn configs :P"/> &nbsp;
 <img width='320' height='240' src='http://f.cl.ly/items/432c1g1V0B3s1l1j0j2Z/hospital-commit.jpg' title="Add dropbox button - Fixes #48" /> &nbsp;
 <img width='320' height='240' src='http://farm8.staticflickr.com/7378/10213630734_17d59a3482.jpg' title="naaaaaa" /> &nbsp;
