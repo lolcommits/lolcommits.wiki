@@ -10,7 +10,7 @@ If you're not happy with the extra wait time, try using the `--fork` or `LOLCOMM
 Simply use the --device option (or `LOLCOMMITS_DEVICE` env var). This will be passed directly to the `device` argument on the `mplayer` command.
 
 
-### How do I uninstall lolcommits
+### How do I uninstall or disable lolcommits?
 
 Normally if you already have the gem installed, cd to your repository and simply type;
 
@@ -18,12 +18,11 @@ Normally if you already have the gem installed, cd to your repository and simply
 
 If you don't have the gem installed, you'll need to manually remove the post-commit hook that we created. To do this, edit the file at `/path/to/your/repo/.git/hooks/post-commit` removing the lines for the lolcommits hook (or delete this file entirely if you have no other hooks in use). 
 
-Finally if you want to completely blow away all traces of lolcommits (:bomb: :exclamation:), run the following:
+Finally if you want to completely blow away all traces of lolcommits (:bomb::exclamation:) run the following:
 
     lolcommits --disable
     rm -r ~/.lolcommits
     gem uninstall lolcommits
-
 
 
 ### How can I get lolcommits to work with RVM?
