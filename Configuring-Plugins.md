@@ -19,7 +19,11 @@ And now... the plugins!
 
 ### loltext
 
-The default plugin that overlays your git commit message onto the lolcommit capture.  If you want naked images, disable this.
+The default plugin that overlays your git commit message onto the lolcommit capture. You can adjust the font, color, size and position of text on your lolcommit. Both sha and commit message options can be set with:
+
+    lolcommits --config -p loltext
+
+**NOTE**: If you want naked images, disable this plugin.
 
 ### twitter
 
