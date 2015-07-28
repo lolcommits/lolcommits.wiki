@@ -26,8 +26,7 @@ Any extra arguments you pass with the --enable command are auto-appended to the 
                                                                                                                                                        
     lolcommits --enable --delay=5 --animate=4 --fork                                                                                                   
                                                                                                                                                        
-This will configure capturing of an animated gif (4 secs) after a 5 sec delay in a forked process. See the section below for more capture configuration variables.     
-
+This will configure capturing of an animated gif (4 secs) after a 5 sec delay in a forked process. See the section below for more capture configuration variables.
 
 ===
 
