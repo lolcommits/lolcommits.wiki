@@ -1,3 +1,5 @@
+#### Environment Variables 
+
 lolcommits has some capture options for additional lulz. You can enable these via environment variables like so;                   
                                                                                                                                    
 * `LOLCOMMITS_DEVICE` set a webcam device - **mac and linux only**                                                                 
