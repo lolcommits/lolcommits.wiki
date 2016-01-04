@@ -10,7 +10,7 @@ And for ffmpeg on Linux Mint 17:
 
     sudo add-apt-repository  ppa:mc3man/trusty-media
     apt-get update
-    apt-get install ffmpet
+    apt-get install ffmpeg
 
 On Fedora, enable the rpmfusion repository (for mplayer) and run:
 
