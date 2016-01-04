@@ -4,7 +4,7 @@ Install dependencies using your package manager of choice, for example in Ubuntu
 
 You also need ruby and ruby-dev
 
-    sudo apt-get install ruby ruby-dev
+    sudo apt-get install make ruby ruby-dev
 
 And for ffmpeg on Linux Mint 17:
 
