@@ -2,9 +2,9 @@ Install dependencies using your package manager of choice, for example in Ubuntu
 
     sudo apt-get install mplayer imagemagick libmagickwand-dev
 
-You also need ruby-dev
+You also need ruby and ruby-dev
 
-    sudo apt-get install ruby-dev
+    sudo apt-get install ruby ruby-dev
 
 And for ffmpeg on Linux Mint 17:
 
