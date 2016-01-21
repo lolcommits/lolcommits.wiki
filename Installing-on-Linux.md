@@ -12,6 +12,10 @@ And for ffmpeg on Linux Mint 17:
     apt-get update
     apt-get install ffmpeg
 
+for Ubuntu 15.10:
+
+  sudo apt-get install ruby-http-parser.rb ruby-bcrypt ruby-oj
+
 On Fedora, enable the rpmfusion repository (for mplayer) and run:
 
     sudo yum install ImageMagick ImageMagick-devel mplayer
