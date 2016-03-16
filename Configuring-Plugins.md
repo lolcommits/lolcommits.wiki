@@ -25,6 +25,16 @@ The default plugin that overlays your git commit message onto the lolcommit capt
 
 **NOTE**: If you want naked images, disable this plugin.
 
+### slack
+
+Sends your commit images to one (or more) Slack channels. First ensure you are logged into [Slack](https://slack.com) in your browser. Then to configure and enable the plugin run:
+
+    lolcommits --config -p slack
+
+You'll be asked to open [this page](https://api.slack.com/web) in your browser and generate a new API token. You can either quickly generate a test token, or register a new 'Slack Application' and use the OAuth token from that. After setting your token, set the channels you'd like to post to, unfortunately you need to use the salck channel ID (rather than channel name), you can grab these from fire [this request](https://api.slack.com/methods/channels.list/test) and scanning the JSON response.
+
+That's it! Your next lolcommit will appear in the channel chat for all to see.
+
 ### twitter
 
 Sends your commit images and messages to a Twitter account. To enable run:
