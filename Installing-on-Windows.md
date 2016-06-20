@@ -13,7 +13,7 @@ First, please ensure you have [git](http://git-scm.com/downloads) installed and 
 
 ### ImageMagick
 
-1. Download **ImageMagick** from [here](http://ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/) e.g. `ImageMagick-6.8.0-3-Q16-windows-dll.exe`. **NOTE**: At the time of writing this _older version_ of ImageMagick is known to work with the MiniMagick gem on Windows. Ymmv with newer or different versions of ImageMagick and the MiniMagick gem.
+1. Download **ImageMagick** from [here](http://ftp.icm.edu.pl/packages/ImageMagick/binaries/) e.g. `ImageMagick-6.8.0-3-Q16-windows-dll.exe`. **NOTE**: At the time of writing this _older version_ of ImageMagick is known to work with the MiniMagick gem on Windows. Ymmv with newer or different versions of ImageMagick and the MiniMagick gem.
 2. When prompted make sure **Add application directory to your system path** is checked before proceeding.
 3. Close and reopen your command prompt to reload your PATH variables.
 4. Run `convert -v` to check the install worked.
