@@ -15,5 +15,5 @@ Welcome to the lolcommits wiki!  Click the links below to jump to a topic.
 ### Configuration
 
 * [[Configuring Plugins]]
-* [Customising your lolcommits](https://github.com/mroth/lolcommits/wiki/Configure-Commit-Capturing#loltext-options)
+* [Styling your lolcommits](https://github.com/mroth/lolcommits/wiki/Configure-Commit-Capturing#loltext-options)
 * [[Configure Commit Capturing]]
