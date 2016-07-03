@@ -31,14 +31,51 @@ This will configure capturing of an animated gif (4 secs) after a 5 sec delay in
 
 ===
 
-#### Loltext font options
+#### Loltext options
 
-You can configure the default loltext plugin to adjust the font, color, size and position of text on your lolcommit. Both sha and commit message options can be set with:
+You can configure the default loltext plugin to adjust the style of your lolcommit:
 
     lolcommits --config -p loltext
 
-* text color (hex or text)
-* text font (full path to a font file)
-* text position (NE,SW, SE, NW, C)
+* text color
+* text font
+* text position
+* uppercase text?
 * size (point size for the font)
-* stroke color (font outline color)                                                                                                                                                                                                                                                                   
+* stroke color (font outline color)
+* transparent overlay (fills your image with a random background color)
+* transparent overlay % (sets the fill colorise strength)
+
+Please note that:
+
+* The message and sha text can have different text options
+* Always use the full absolute path to fonts
+* Any blank options will use the default (indicated when you are prompted for an option)
+* Valid text positions are NE, NW, SE, SW, S, C (entered)
+* Colors can be hex #FC0 value or a string 'white'
+* You can set one or more `overlay_colors` using a comma separator
+
+With this many options, it is possible to create a unique style for your lolcommits. For example, to achieve these popular [hipster-styled](https://twitter.com/matthutchin/status/738411190343368704) commits, try the following:
+
+```
+loltext:
+  enabled: true
+  :message:
+    :color: white
+    :font: "/Users/matt/Library/Fonts/Raleway-Light.ttf"
+    :position: C
+    :size: 30
+    :stroke_color: none
+    :uppercase: true
+  :sha:
+    :color: white
+    :font: "/Users/matt/Library/Fonts/Raleway-Light.ttf"
+    :position: S
+    :size: 20
+    :stroke_color: none
+    :uppercase: false
+  :overlay:
+    :enabled: true
+```
+
+**NOTE**: you can grab the '_Raleway-Light_' font for free from [fontsquirrel](https://www.fontsquirrel.com/fonts/Raleway). 
