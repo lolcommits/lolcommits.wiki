@@ -1,4 +1,5 @@
 I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki here.
+
 <img width='320' height='240' src='http://i.imgur.com/KVWc7NZ.jpg' title="New promises"/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/6pM6fDt.jpg' title="Minor fix."/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/x2TYLnB.jpg?1' title="Opsss, i changed unicorn configs :P"/> &nbsp;
@@ -104,9 +105,14 @@ I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or in
 <img width='320' height='240' src="http://i.imgur.com/XTUAd7t.jpg?1" />
 &nbsp;
 <img width='320' height='240' src="https://raw.githubusercontent.com/TVLuke/lolcommits/master/www/4313de189d4.gif" />
+&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/f2i35Or.jpg" />
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/FRS7xrT.jpg" />
+&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/fWCqf8U.jpg" />
+&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/u0YYjYW.jpg" />
+&nbsp;
 <img width='320' height='240' src="https://i.imgsafe.org/0497edf.gif" />
+&nbsp;
