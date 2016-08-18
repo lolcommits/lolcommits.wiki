@@ -1,3 +1,5 @@
+## Ubuntu and alike
+
 Install dependencies using your package manager of choice, for example in Ubuntu:
 
     sudo apt-get install mplayer imagemagick libmagickwand-dev
@@ -16,12 +18,22 @@ for Ubuntu 15.10:
     
     sudo apt-get install ruby-http-parser.rb ruby-bcrypt ruby-oj
 
-On Fedora, enable the rpmfusion repository (for mplayer) and run:
-
-    sudo yum install ImageMagick ImageMagick-devel mplayer
-
 Then install the lolcommits gem:
 
     sudo gem install lolcommits
+
+## Fedora
+
+Basic installation:
+
+    sudo dnf install ruby-devel rubygems redhat-rpm-config gcc-c++
+    sudo gem install lolcommits
+
+## Enable lolcommits
+
+For mplayer, enable the rpmfusion repository and run:
+
+    sudo yum install ImageMagick ImageMagick-devel mplayer
+
 
 Then you can `lolcommits --enable` in any git repo as above.
