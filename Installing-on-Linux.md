@@ -29,11 +29,10 @@ Basic installation:
     sudo dnf install ruby-devel rubygems redhat-rpm-config gcc-c++
     sudo gem install lolcommits
 
-## Enable lolcommits
-
 For mplayer, enable the rpmfusion repository and run:
 
     sudo yum install ImageMagick ImageMagick-devel mplayer
 
+## Enable lolcommits
 
 Then you can `lolcommits --enable` in any git repo as above.
