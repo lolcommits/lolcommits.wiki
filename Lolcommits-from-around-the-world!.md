@@ -1,5 +1,6 @@
 I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki here.
 
+<img width='320' height='240' src='http://i.imgur.com/1hQMRhI.jpg' title="Added display frame info"/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/KVWc7NZ.jpg' title="New promises"/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/6pM6fDt.jpg' title="Minor fix."/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/x2TYLnB.jpg?1' title="Opsss, i changed unicorn configs :P"/> &nbsp;
