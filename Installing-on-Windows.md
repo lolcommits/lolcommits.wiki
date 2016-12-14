@@ -7,6 +7,13 @@
 
 **Note**: This guide is not for cygwin, and assumes you have installed Ruby via the [one-click installer](http://rubyinstaller.org/). These steps are known to work with 32/64 bit versions of Windows 7, 8, 8.1 and 10 (tech-preview).
 
+### Before you start
+
+Check if you are running a 32-bit or 64-bit Windows install. The Ruby one-click-installer and Ruby Devkit come in both flavours.  With the wrong version, you will have issues installing lolcommits gem dependencies that require native compiling.
+
+* With 'Start' screen open, just type "system' and select 'System' in the 'Search result panel'
+* Listed under 'System type' it will display 32 or 64 bit
+
 ### Git
 
 First, please ensure you have [git](http://git-scm.com/downloads) installed and working. The `git` command should be available in your Windows command prompt. Type `git --version` to check the install worked.
