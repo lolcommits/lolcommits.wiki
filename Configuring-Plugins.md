@@ -101,6 +101,6 @@ You will be asked to open a URL in your browser. This will take you to Oauth pag
 
 ### term_output
 
-Outputs the captured lolcommit image immediately after capturing, to the terminal command line. Currently only [iTerm2](https://www.iterm2.com/documentation-images.html) supports this. 
+Outputs the lolcommit image on the terminal command line immediately after capturing. Currently only [iTerm2](https://www.iterm2.com/documentation-images.html) supports this. 
 
     lolcommits --config -p term_output
