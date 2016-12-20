@@ -1,4 +1,4 @@
-Lolcommits currently has **6 plugins** that (when enabled) perform additional work on your lolcommit image after capturing.  To list or configure the available plugins use the following commands:
+Lolcommits currently has **13 plugins** that (when enabled) perform additional work on your lolcommit image after capturing.  To list or configure the available plugins use the following commands:
 
     lolcommits --plugins
     lolcommits --config
