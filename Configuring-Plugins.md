@@ -23,6 +23,8 @@ The default plugin that overlays your git commit message onto the lolcommit capt
 
     lolcommits --config -p loltext
 
+Read [configuring commit capturing](https://github.com/mroth/lolcommits/wiki/Configure-Commit-Capturing#loltext-options), for full details on all `loltext` options. 
+
 **NOTE**: If you want naked images, disable this plugin.
 
 ### slack
@@ -81,13 +83,13 @@ Set an `endpoint` (the URL of where you want to send the POST requests) and `ena
 
 ### lolsrv
 
-[lolsrv](https://github.com/eteubert/lolsrv) is a small Rest-ful Sinatra app you can host to show off your lolcommits.  It uses mongodb and can be easily hosted on Heroku.  Configure the plugin to upload and sync with the following:
+[lolsrv](https://github.com/eteubert/lolsrv) is a small Rest-ful Sinatra app you can host to show off your lolcommits. It uses mongodb and can be easily hosted on Heroku. Configure the plugin to upload and sync with the following:
 
     lolcommits --config -p lolsrv
 
 Specify the server's host name (e.g. http://mylolsrv.com), and set `enabled` to `true`.
 
-### lol_yammer
+### yammer
 
 [Yammer](https://about.yammer.com) provides collaboration software that empowers employees to be more productive and successful, making it easier to take on any business challenge.
 
@@ -96,3 +98,9 @@ Post status to your Yammer organization with the commit message and lolcommit im
     lolcommits --config -p yammer
 
 You will be asked to open a URL in your browser. This will take you to Oauth page in Yammer. Allow the app and copy the `code` param when redirected to localhost, then paste it in the prompt.
+
+### term_output
+
+Outputs the captured lolcommit image immediately after capturing, to the terminal command line. Currently only [iTerm2](https://www.iterm2.com/documentation-images.html) supports this. 
+
+    lolcommits --config -p term_output
