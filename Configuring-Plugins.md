@@ -99,6 +99,28 @@ Post status to your Yammer organization with the commit message and lolcommit im
 
 You will be asked to open a URL in your browser. This will take you to Oauth page in Yammer. Allow the app and copy the `code` param when redirected to localhost, then paste it in the prompt.
 
+
+### tumblr
+
+A simple plugin to post to your [Tumblr](http://tumblr.com). Configure it with a Tumblr access token and secret. This plugin's config will guide you through the process.
+
+    lolcommits --config -p tumblr
+
+
+### flowdock
+
+Plugin to post to a [FlowDock](https://www.flowdock.com) chat room. The plugin will walk you through getting an access token and configuring which room to post to.
+
+    lolcommits --config -p flowdock
+
+
+### hipchat
+
+Plugin to post to a [HipChat](https://www.hipchat.com) chat room. The plugin will walk you through configuring which room to post to.
+
+    lolcommits --config -p hipchat
+
+
 ### term_output
 
 Outputs the lolcommit image on the terminal command line immediately after capturing. Currently only [iTerm2](https://www.iterm2.com/documentation-images.html) supports this. See [here](https://github.com/mroth/lolcommits/pull/315) for an example of how this looks.
