@@ -1,4 +1,4 @@
-Lolcommits currently has **12 plugins** that (when enabled) perform additional work on your lolcommit image after capturing. 
+Lolcommits currently has **12 plugins** that (when enabled) perform additional work on your lolcommit image before and/or after capturing. 
 
 Until recently, all plugins lived inside the main lolcommits gem. We are in the
 process of extracting them to individual gems. For [gem
