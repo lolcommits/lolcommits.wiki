@@ -1,9 +1,22 @@
-Lolcommits currently has **12 plugins** that (when enabled) perform additional work on your lolcommit image after capturing.  To list or configure the available plugins use the following commands:
+Lolcommits currently has **12 plugins** that (when enabled) perform additional work on your lolcommit image after capturing. 
+
+Until recently, all plugins lived inside the main lolcommits gem. We are in the
+process of extracting them to individual gems. For [gem
+plugins](https://github.com/lolcommits), you'll need
+to install the gem first:
+
+    [sudo] gem install lolcommits-plugin-sample
+
+To list available/installed plugins use:
 
     lolcommits --plugins
+
+Plugins can be easily enabled, configured or disabled with the `--config`
+option:
+
     lolcommits --config
-    # OR
-    lolcommits --config -p plugin-name
+    # or
+    lolcommits --config -p loltxt
 
 Set the enabled flag to `true` or `false` to turn a plugin *ON* or *OFF*.  
 
@@ -126,3 +139,8 @@ Plugin to post to a [HipChat](https://www.hipchat.com) chat room. The plugin wil
 Outputs the lolcommit image on the terminal command line immediately after capturing. Currently only [iTerm2](https://www.iterm2.com/documentation-images.html) supports this. See [here](https://github.com/mroth/lolcommits/pull/315) for an example of how this looks.
 
     lolcommits --config -p term_output
+
+
+### Developing your own plugin?
+Follow this [this simple guide](https://github.com/lolcommits/lolcommits-plugin-sample) for the
+Lolcommits Plugin Sample gem.
