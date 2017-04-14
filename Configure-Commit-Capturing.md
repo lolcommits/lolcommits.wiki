@@ -40,12 +40,15 @@ Please note that:
 
 * The message and sha text can have different text options
 * Always use the full absolute path to fonts
-* Any blank options will use the default (indicated when you are prompted for an option)
-* Valid text positions are NE, NW, SE, SW, S, C (entered)
-* Colors can be hex #FC0 value or a string 'white'
-* You can set one or more `overlay_colors` using a comma separator
+* Any blank options will use the default (indicated when prompted for an option)
+* Valid text positions are NE, NW, SE, SW, S, C (centered)
+* Colors can be hex #FC0 values or strings 'white'
+* You can set one or more `overlay_colors` to pick from, separated with commas
 
-With this many options, it is possible to create a unique style for your lolcommits. For example, to achieve these popular [hipster-styled](https://twitter.com/matthutchin/status/738411190343368704) commits, try the following:
+With these options it's possible to create your own unique lolcommit format.
+For example, to achieve these
+[hipster-styled](https://twitter.com/matthutchin/status/738411190343368704)
+commits, try the following:
 
 ```
 loltext:
@@ -68,7 +71,8 @@ loltext:
     :enabled: true
 ```
 
-**NOTE**: you can grab the '_Raleway-Light_' font for free from [fontsquirrel](https://www.fontsquirrel.com/fonts/Raleway). 
+**NOTE**: you can grab the '_Raleway-Light_' font for free from
+[fontsquirrel](https://www.fontsquirrel.com/fonts/Raleway).
 
 ---
 
