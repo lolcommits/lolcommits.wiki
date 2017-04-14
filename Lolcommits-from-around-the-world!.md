@@ -1,21 +1,5 @@
 I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki here.
 
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/4fff2afa8f9.jpg"/> &nbsp;
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/9b1b305912d.jpg"/><br/>
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/37e954beb2f.gif"/> &nbsp;
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/125d9f639eb.jpg"/><br/>
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/597d93a4793.jpg"/> &nbsp;
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/926e048798c.jpg"/><br/>
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/ade1ae7c9be.jpg"/> &nbsp;
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/b2c8fa0fbd9.gif"/><br/>
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/c394ab6cf95.jpg"/> &nbsp;
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/cf957220f11.gif"/><br/>
-<img width='320' height='240' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/ef4b66d99ed.jpg"/> &nbsp;
-<img width='320' height='180' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/8bff9fa35bc.jpg"/><br/>
-<img width='320' height='180' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/9bb85638f40.jpg"/> &nbsp;
-<img width='320' height='180' src="https://dl.dropboxusercontent.com/u/2250669/lolcommits/fav/800fdb5efec.jpg"/>
-<br/>
-
 <img width='320' height='240' src='http://i.imgur.com/1hQMRhI.jpg' title="Added display frame info"/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/KVWc7NZ.jpg' title="New promises"/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/6pM6fDt.jpg' title="Minor fix."/> &nbsp;
