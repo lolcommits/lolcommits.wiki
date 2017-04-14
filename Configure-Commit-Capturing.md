@@ -19,7 +19,7 @@ Or they can be set via the following arguments in the capture command (located i
 
 **NOTE**: Use the `--devices` argument to see a list of available attached camera devices (mac only)  
 
-===
+---
 
 #### Loltext Options
 
@@ -70,7 +70,7 @@ loltext:
 
 **NOTE**: you can grab the '_Raleway-Light_' font for free from [fontsquirrel](https://www.fontsquirrel.com/fonts/Raleway). 
 
-===
+---
 
 #### Pass Capture Options with `--enable`
 
