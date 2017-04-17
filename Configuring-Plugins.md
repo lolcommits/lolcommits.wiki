@@ -1,8 +1,8 @@
-Lolcommits currently has **12 plugins** that (when enabled) perform additional work on your lolcommit image before and/or after capturing. 
+Lolcommits currently has a collection of plugins that (when enabled) perform additional work on your lolcommit before and/or after capturing. 
 
 Until recently, all plugins lived inside the main lolcommits gem. We are in the
 process of extracting them to individual gems. For [gem
-plugins](https://github.com/lolcommits), you'll need
+plugins](https://github.com/search?q=topic%3Alolcommits-plugin+org%3Alolcommits&type=Repositories), you'll need
 to install the gem first:
 
     [sudo] gem install lolcommits-plugin-sample
@@ -30,15 +30,23 @@ You can always check the current lolcommits configuration file (per repository a
 
 And now... the plugins!
 
-### loltext
+### [loltext](https://github.com/lolcommits/lolcommits-loltext)
 
 The default plugin that overlays your git commit message onto the lolcommit capture. You can adjust the font, color, size and position of text on your lolcommit. Both sha and commit message options can be set with:
 
     lolcommits --config -p loltext
 
-Read [configuring commit capturing](https://github.com/mroth/lolcommits/wiki/Configure-Commit-Capturing#loltext-options), for full details on all `loltext` options. 
+Read [how to configure loltext](https://github.com/lolcommits/lolcommits-loltext#configuration) for full details on all styling options. 
 
 **NOTE**: If you want naked images, disable this plugin.
+
+### [tranzlate](https://github.com/lolcommits/lolcommits-tranzlate)
+
+TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - U CAN HAZ ENABLEZ WITH:
+   
+    gem install lolcommits-tranzlate
+    lolcommits --config -p tranzlate
+    # and set enabled to `true`
 
 ### slack
 
@@ -75,14 +83,6 @@ From the top menu, click 'New Repo' (and give your repository a name). Then clic
     repo_id: [Repo External Id]
 
 Now all future lolcommits in this repo will be uploaded to the [lolcommits-dot-com](http://lolcommits-dot-com.herokuapp.com) app. The app itself has been open-sourced and lives on [GitHub](https://github.com/kenmazaika/lolcommit-server), pull-requests are welcome!
-
-### tranzlate 
-
-TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - U CAN HAZ ENABLEZ WITH:
-
-    lolcommits --config -p tranzlate
-
-and set enabled to `true`
 
 ### uploldz
 
@@ -142,5 +142,5 @@ Outputs the lolcommit image on the terminal command line immediately after captu
 
 
 ### Developing your own plugin?
-Follow this [this simple guide](https://github.com/lolcommits/lolcommits-plugin-sample) for the
-Lolcommits Plugin Sample gem.
+
+Follow [this simple guide](https://github.com/lolcommits/lolcommits-plugin-sample) at the Lolcommits Plugin Sample README.
