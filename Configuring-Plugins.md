@@ -143,4 +143,4 @@ Outputs the lolcommit image on the terminal command line immediately after captu
 
 ### Developing your own plugin?
 
-Follow [this simple guide](https://github.com/lolcommits/lolcommits-plugin-sample) at the Lolcommits Plugin Sample README.
+Follow [this simple guide](https://github.com/lolcommits/lolcommits-plugin-sample#developing-your-own-plugin) at the Lolcommits Plugin Sample README.
