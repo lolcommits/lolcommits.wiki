@@ -115,4 +115,4 @@ I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or in
 &nbsp;
 
 ## Timelapses
-[https://www.youtube.com/watch?v=kn94pYkgyJ0](https://www.youtube.com/watch?v=kn94pYkgyJ0)
+[![6 months of coding](https://img.youtube.com/vi/kn94pYkgyJ0/0.jpg)](https://www.youtube.com/watch?v=kn94pYkgyJ0)
