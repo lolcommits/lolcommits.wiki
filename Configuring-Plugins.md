@@ -34,7 +34,7 @@ And now... the plugins!
 
 The default plugin that overlays your git commit message onto the lolcommit capture. You can adjust the font, color, size and position of text on your lolcommit. Both sha and commit message options can be set with:
 
-    gem install lolcommits-twitter # optionally update the plugin first 
+    gem install lolcommits-loltext # optionally update the plugin first 
     lolcommits --config -p loltext
 
 Read [how to configure loltext](https://github.com/lolcommits/lolcommits-loltext#configuration) for full details on all styling options. 
