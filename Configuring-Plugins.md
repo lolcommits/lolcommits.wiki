@@ -48,6 +48,16 @@ TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - U CAN HAZ ENABLEZ WITH:
     lolcommits --config -p tranzlate
     # and set enabled to `true`
 
+### [twitter](https://github.com/lolcommits/lolcommits-twitter)
+
+Sends your commit images and messages to a Twitter account. To enable run:
+
+    lolcommits --config -p twitter
+
+You'll be asked to open your browser to generate a new authentication PIN. Enter the PIN when prompted. This saves a Twitter access_key and token to your lolcommits config file.  Your next lolcommits will be tweeted.
+
+*NOTE*: if you enable this plugin for another repository you may want to copy the yaml credentials too (so Twitter does not de-authorize the connection).
+
 ### slack
 
 Sends your commit images to one (or more) Slack channels. First ensure you are logged into [Slack](https://slack.com) in your browser. Then to configure and enable the plugin run:
@@ -57,16 +67,6 @@ Sends your commit images to one (or more) Slack channels. First ensure you are l
 You'll be asked to open [this page](https://api.slack.com/web) in your browser and generate a new API token. You can either quickly generate a test token, or register a new 'Slack Application' and use the OAuth token from that. After setting your token, set the channels you'd like to post to, unfortunately you need to use the salck channel ID (rather than channel name), you can grab these from fire [this request](https://api.slack.com/methods/channels.list/test) and scanning the JSON response.
 
 That's it! Your next lolcommit will appear in the channel chat for all to see.
-
-### twitter
-
-Sends your commit images and messages to a Twitter account. To enable run:
-
-    lolcommits --config -p twitter
-
-You'll be asked to open your browser to generate a new authentication PIN. Enter the PIN when prompted. This saves a Twitter access_key and token to your lolcommits config file.  Your next lolcommits will be tweeted.
-
-*NOTE*: if you enable this plugin for another repository you may want to copy the yaml credentials too (so Twitter does not de-authorize the connection).
 
 ### dot_com
 
