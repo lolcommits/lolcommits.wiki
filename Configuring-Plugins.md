@@ -34,6 +34,7 @@ And now... the plugins!
 
 The default plugin that overlays your git commit message onto the lolcommit capture. You can adjust the font, color, size and position of text on your lolcommit. Both sha and commit message options can be set with:
 
+    gem install lolcommits-twitter # optionally update the plugin first 
     lolcommits --config -p loltext
 
 Read [how to configure loltext](https://github.com/lolcommits/lolcommits-loltext#configuration) for full details on all styling options. 
@@ -50,9 +51,11 @@ TRANZLATE YOAR COMMIT MSG TO LOLSPEKK - U CAN HAZ ENABLEZ WITH:
 
 ### [twitter](https://github.com/lolcommits/lolcommits-twitter)
 
-Sends your commit images and messages to a Twitter account. To enable run:
+Tweets your lolcommit images (and message) to Twitter. Install and enable with:
 
+    gem install lolcommits-twitter
     lolcommits --config -p twitter
+    # and set enabled to `true` and authenticate with Twitter
 
 You'll be asked to open your browser to generate a new authentication PIN. Enter the PIN when prompted. This saves a Twitter access_key and token to your lolcommits config file.  Your next lolcommits will be tweeted.
 
