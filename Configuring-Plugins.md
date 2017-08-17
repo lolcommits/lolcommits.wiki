@@ -78,7 +78,7 @@ That's it! Your next lolcommit will appear in the channel chat for all to see.
 From the top menu, click 'New Repo' (and give your repository a name). Then click 'Account Info' to see the keys you'll need to configure the gem;
 
     # cd to your local lolcommits enabled repo and type
-    lolcommits --config --p dot_com
+    lolcommits --config -p dot_com
 
     enabled: [true or false]
     api_key: [API Key]
