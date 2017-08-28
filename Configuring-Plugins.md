@@ -61,15 +61,18 @@ You'll be asked to open your browser to generate a new authentication PIN. Enter
 
 *NOTE*: if you enable this plugin for another repository you may want to copy the yaml credentials too (so Twitter does not de-authorize the connection).
 
-### slack
+### [slack](https://github.com/lolcommits/lolcommits-slack)
 
 Sends your commit images to one (or more) Slack channels. First ensure you are logged into [Slack](https://slack.com) in your browser. Then to configure and enable the plugin run:
 
     lolcommits --config -p slack
 
-You'll be asked to open [this page](https://api.slack.com/web) in your browser and generate a new API token. You can either quickly generate a test token, or register a new 'Slack Application' and use the OAuth token from that. After setting your token, set the channels you'd like to post to, unfortunately you need to use the salck channel ID (rather than channel name), you can grab these from fire [this request](https://api.slack.com/methods/channels.list/test) and scanning the JSON response.
+This plugin uses Slack [legacy tokens](https://api.slack.com/custom-integrations/legacy-tokens) for
+authentication. Create (or grab) them [here](https://api.slack.com/custom-integrations/legacy-tokens). Or register a new 'Slack Application' and use the OAuth token from that. 
 
-That's it! Your next lolcommit will appear in the channel chat for all to see.
+After setting your token, set the channels you'd like to post to. Unfortunately you'll need to use the channel ID (rather than channel name). You can grab these by sending [this request](https://api.slack.com/methods/channels.list/test) and scanning the JSON response.
+
+That's it! Your next lolcommit will appear in the Slack channel(s) for all to see.
 
 ### dot_com
 
