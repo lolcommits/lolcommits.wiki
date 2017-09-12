@@ -90,17 +90,17 @@ From the top menu, click 'New Repo' (and give your repository a name). Then clic
 
 Now all future lolcommits in this repo will be uploaded to the [lolcommits-dot-com](http://lolcommits-dot-com.herokuapp.com) app. The app itself has been open-sourced and lives on [GitHub](https://github.com/kenmazaika/lolcommit-server), pull-requests are welcome!
 
-### uploldz
+### [uploldz](https://github.com/lolcommits/lolcommits-uploldz)
 
-Uploads your lolcommits to any remote server with an HTTP POST request.  For central storage and/or more lolz.
+Uploads your lolcommits to any remote server with an HTTP POST request. For central storage and/or more lolz.
 
-The request will include the image under the key `file`, and the repository it came from under `repo`. Useful for teams who want to share their lolcommits with each other! To enable, run:
+The request will include the image under the key `file`, and the repository it came from under `repo`. Useful for teams who want to host their own lolcommits and share with each other! To enable, run:
 
     lolcommits --config -p uploldz
 
 Set an `endpoint` (the URL of where you want to send the POST requests) and `enabled` to `true`.
 
-### lolsrv
+### [lolsrv](https://github.com/lolcommits/lolcommits-lolsrv)
 
 [lolsrv](https://github.com/eteubert/lolsrv) is a small Rest-ful Sinatra app you can host to show off your lolcommits. It uses mongodb and can be easily hosted on Heroku. Configure the plugin to upload and sync with the following:
 
