@@ -74,21 +74,21 @@ After setting your token, set the channels you'd like to post to. Unfortunately 
 
 That's it! Your next lolcommit will appear in the Slack channel(s) for all to see.
 
-### dot_com
+### [dotcom](https://github.com/lolcommits/lolcommits-dotcom)
 
 [lolcommits-dot-com](http://lolcommits-dot-com.herokuapp.com) is web app hosting lolcommits for multiple repositories! You can signup for free via GitHub authentication.  
 
-From the top menu, click 'New Repo' (and give your repository a name). Then click 'Account Info' to see the keys you'll need to configure the gem;
+From the top menu, click 'New Repo' (and give your repository a name). Then click '[Account Info](http://lolcommits-dot-com.herokuapp.com/users/account)' to see the keys you'll need to configure the gem;
 
     # cd to your local lolcommits enabled repo and type
-    lolcommits --config -p dot_com
+    lolcommits --config -p dotcom
 
     enabled: [true or false]
     api_key: [API Key]
     api_secret: [API Secret]
     repo_id: [Repo External Id]
 
-Now all future lolcommits in this repo will be uploaded to the [lolcommits-dot-com](http://lolcommits-dot-com.herokuapp.com) app. The app itself has been open-sourced and lives on [GitHub](https://github.com/kenmazaika/lolcommit-server), pull-requests are welcome!
+Now all future lolcommits in this repo will be uploaded to the [lolcommits-dot-com](http://lolcommits-dot-com.herokuapp.com) app. The app itself has been open-sourced and lives on [GitHub](https://github.com/lolcommits/lolcommits-dot-com), pull-requests are welcome!
 
 ### [uploldz](https://github.com/lolcommits/lolcommits-uploldz)
 
