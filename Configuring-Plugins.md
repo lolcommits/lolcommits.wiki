@@ -115,7 +115,7 @@ Outputs the lolcommit image on the terminal command line immediately after captu
     lolcommits --config -p term_output
 
 
-### [Tumblr](https://github.com/lolcommits/lolcommits-tumblr)
+### [tumblr](https://github.com/lolcommits/lolcommits-tumblr)
 
 A simple plugin to post to your [Tumblr](http://tumblr.com). Configure it with a Tumblr access token and secret. This plugin's config will guide you through the process.
 
