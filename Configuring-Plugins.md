@@ -121,15 +121,21 @@ A simple plugin to post to your [Tumblr](http://tumblr.com). Configure it with a
 
     lolcommits --config -p Tumblr
 
-### yammer
 
-[Yammer](https://about.yammer.com) provides collaboration software that empowers employees to be more productive and successful, making it easier to take on any business challenge.
+### [hipchat](https://github.com/lolcommits/lolcommits-hipchat)
 
-Post status to your Yammer organization with the commit message and lolcommit image.
+Plugin to post to a [HipChat](https://www.hipchat.com) chat room. The plugin will walk you through configuring which room to post to.
+
+    lolcommits --config -p hipchat
+
+
+### [yammer](https://github.com/lolcommits/lolcommits-yammer)
+
+Automatically post a status message to your [Yammer](https://about.yammer.com) organization with the commit message and lolcommit image.
 
     lolcommits --config -p yammer
 
-You will be asked to open a URL in your browser. This will take you to Oauth page in Yammer. Allow the app and copy the `code` param when redirected to localhost, then paste it in the prompt.
+You will be asked to confirm access for this plugin at [Yammer](https://yammer.com) (link opens automatically).
 
 
 ### flowdock
@@ -137,13 +143,6 @@ You will be asked to open a URL in your browser. This will take you to Oauth pag
 Plugin to post to a [FlowDock](https://www.flowdock.com) chat room. The plugin will walk you through getting an access token and configuring which room to post to.
 
     lolcommits --config -p flowdock
-
-
-### hipchat
-
-Plugin to post to a [HipChat](https://www.hipchat.com) chat room. The plugin will walk you through configuring which room to post to.
-
-    lolcommits --config -p hipchat
 
 
 ### Developing your own plugin?
