@@ -138,7 +138,7 @@ Automatically post a status message to your [Yammer](https://about.yammer.com) o
 You will be asked to confirm access for this plugin at [Yammer](https://yammer.com) (link opens automatically).
 
 
-### flowdock
+### [flowdock](https://github.com/lolcommits/lolcommits-flowdock)
 
 Plugin to post to a [FlowDock](https://www.flowdock.com) chat room. The plugin will walk you through getting an access token and configuring which room to post to.
 
