@@ -145,6 +145,14 @@ Plugin to post to a [FlowDock](https://www.flowdock.com) chat room. The plugin w
     lolcommits --config -p flowdock
 
 
+### [protonet](https://github.com/lolcommits/lolcommits-protonet)
+
+This plugin allows you to push lolcommits to a [Protonet](https://protonet.com/) box. The captured commit image is uploaded with a randomly generated message that includes the commit sha and branch name.
+
+You should follow the API documentation found on your box under Help/"Protonet REST API" to get an API token. Enable and configure this plugin with:
+
+    lolcommits --config -p protonet
+
 ### Developing your own plugin?
 
 Follow [this simple guide](https://github.com/lolcommits/lolcommits-plugin-sample#developing-your-own-plugin) at the Lolcommits Plugin Sample README.
