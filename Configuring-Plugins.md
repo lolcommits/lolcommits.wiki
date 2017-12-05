@@ -12,7 +12,7 @@ You can enable, configure or disable a plugin with the `--config` option:
 
 Set the enabled flag to `true` or `false` to turn a plugin *ON* or *OFF*. Uninstalling the plugin gem also disables it (but does retain the plugin configuration, should you wish to install it again in the future).
 
-You can always check the repo's current configuration file (at $HOME/.lolcommits/$REPOSITORY_NAME/config.yml) with this command:
+You can always check the repo's current configuration file (at `$HOME/.lolcommits/$REPOSITORY_NAME/config.yml`) with this command:
 
     lolcommits --show-config
     # OR
