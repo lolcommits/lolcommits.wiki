@@ -22,7 +22,7 @@ To update a plugin, just install the latest gem version.
 
 ### Developing your own plugin?
 
-Follow [this guide](https://github.com/lolcommits/lolcommits-plugin-sample#developing-your-own-plugin) at the Lolcommits Plugin Sample README. If you do create a new plugin, add it to the list below!
+Follow [this guide](https://github.com/lolcommits/lolcommits-sample_plugin#developing-your-own-plugin) at the Lolcommits Plugin Sample README. If you do create a new plugin, add it to the list below!
 
 ### And now.. the plugins!
 
@@ -33,9 +33,10 @@ Follow [this guide](https://github.com/lolcommits/lolcommits-plugin-sample#devel
 * [dotcom](https://github.com/lolcommits/lolcommits-dotcom)
 * [uploldz](https://github.com/lolcommits/lolcommits-uploldz)
 * [lolsrv](https://github.com/lolcommits/lolcommits-lolsrv)
-* [term_output](https://github.com/lolcommits/lolcommits-term_output)
+* [term output](https://github.com/lolcommits/lolcommits-term_output)
 * [tumblr](https://github.com/lolcommits/lolcommits-tumblr)
 * [hipchat](https://github.com/lolcommits/lolcommits-hipchat)
 * [yammer](https://github.com/lolcommits/lolcommits-yammer)
 * [flowdock](https://github.com/lolcommits/lolcommits-flowdock)
 * [protonet](https://github.com/lolcommits/lolcommits-protonet)
+* [sample plugin](https://github.com/lolcommits/lolcommits-sample_plugin)
