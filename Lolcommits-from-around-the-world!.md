@@ -113,6 +113,10 @@ I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or in
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/fmqHoNY.gif" />
 &nbsp;
+<img width='320' height='240' src="https://img.youtube.com/vi/52Iej1EhMYw/0.jpg" />
+&nbsp;
 
 ## Timelapses
 [![6 months of coding](https://img.youtube.com/vi/kn94pYkgyJ0/0.jpg)](https://www.youtube.com/watch?v=kn94pYkgyJ0)
+&nbsp;
+[![5 years of coding](https://img.youtube.com/vi/zOGl2-EROqk/0.jpg)](https://www.youtube.com/watch?v=zOGl2-EROqk)
