@@ -4,7 +4,7 @@ Install dependencies using your package manager of choice, for example in Ubuntu
 
     sudo apt-get install mplayer imagemagick libmagickwand-dev
 
-You also need ruby and ruby-dev
+You also need make, ruby and ruby-dev
 
     sudo apt-get install make ruby ruby-dev
 
