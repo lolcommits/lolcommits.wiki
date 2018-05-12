@@ -115,7 +115,7 @@ I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or in
 &nbsp;
 <img width='320' height='240' src="https://img.youtube.com/vi/52Iej1EhMYw/0.jpg" />
 &nbsp;
-<img width='320' height='240' src="https://i.imgur.com/xyyznyO.jpg" title="me attempting to do the 😑 emoji" />
+<img width='320' height='240' src="https://i.imgur.com/xyyznyO.jpg" />
 &nbsp;
 
 ## Timelapses
