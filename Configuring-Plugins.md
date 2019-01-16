@@ -25,18 +25,29 @@ To update a plugin, just install the latest gem version.
 Follow [this guide](https://github.com/lolcommits/lolcommits-sample_plugin#developing-your-own-plugin) at the Lolcommits Plugin Sample README. If you do create a new plugin, add it to the list below!
 
 ### And now.. the plugins!
+#### Sample Plugin
+* [sample plugin](https://github.com/lolcommits/lolcommits-sample_plugin)
 
+#### Image Manipulation
+* [lolglitch](https://github.com/tooluser/lolcommits-glitch) - Glitch it up, yo.
+
+#### Text Manipulation
 * [loltext](https://github.com/lolcommits/lolcommits-loltext)
 * [tranzlate](https://github.com/lolcommits/lolcommits-tranzlate)
+
+#### Integrations
 * [twitter](https://github.com/lolcommits/lolcommits-twitter)
 * [slack](https://github.com/lolcommits/lolcommits-slack)
-* [dotcom](https://github.com/lolcommits/lolcommits-dotcom)
-* [uploldz](https://github.com/lolcommits/lolcommits-uploldz)
-* [lolsrv](https://github.com/lolcommits/lolcommits-lolsrv)
-* [term output](https://github.com/lolcommits/lolcommits-term_output)
 * [tumblr](https://github.com/lolcommits/lolcommits-tumblr)
 * [hipchat](https://github.com/lolcommits/lolcommits-hipchat)
 * [yammer](https://github.com/lolcommits/lolcommits-yammer)
 * [flowdock](https://github.com/lolcommits/lolcommits-flowdock)
 * [protonet](https://github.com/lolcommits/lolcommits-protonet)
-* [sample plugin](https://github.com/lolcommits/lolcommits-sample_plugin)
+
+#### Servers & Hosting
+* [dotcom](https://github.com/lolcommits/lolcommits-dotcom)
+* [uploldz](https://github.com/lolcommits/lolcommits-uploldz)
+* [lolsrv](https://github.com/lolcommits/lolcommits-lolsrv)
+
+#### Other
+* [term output](https://github.com/lolcommits/lolcommits-term_output)
