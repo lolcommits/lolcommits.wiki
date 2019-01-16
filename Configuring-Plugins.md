@@ -28,13 +28,6 @@ Follow [this guide](https://github.com/lolcommits/lolcommits-sample_plugin#devel
 #### Sample Plugin
 * [sample plugin](https://github.com/lolcommits/lolcommits-sample_plugin)
 
-#### Image Manipulation
-* [lolglitch](https://github.com/tooluser/lolcommits-glitch) - Glitch it up, yo.
-
-#### Text Manipulation
-* [loltext](https://github.com/lolcommits/lolcommits-loltext)
-* [tranzlate](https://github.com/lolcommits/lolcommits-tranzlate)
-
 #### Integrations
 * [twitter](https://github.com/lolcommits/lolcommits-twitter)
 * [slack](https://github.com/lolcommits/lolcommits-slack)
@@ -43,6 +36,13 @@ Follow [this guide](https://github.com/lolcommits/lolcommits-sample_plugin#devel
 * [yammer](https://github.com/lolcommits/lolcommits-yammer)
 * [flowdock](https://github.com/lolcommits/lolcommits-flowdock)
 * [protonet](https://github.com/lolcommits/lolcommits-protonet)
+
+#### Image Manipulation
+* [lolglitch](https://github.com/tooluser/lolcommits-glitch) - Glitch it up, yo.
+
+#### Text Manipulation
+* [loltext](https://github.com/lolcommits/lolcommits-loltext)
+* [tranzlate](https://github.com/lolcommits/lolcommits-tranzlate)
 
 #### Servers & Hosting
 * [dotcom](https://github.com/lolcommits/lolcommits-dotcom)
