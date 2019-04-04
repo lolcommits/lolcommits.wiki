@@ -17,7 +17,7 @@ Or they can be set via the following arguments in the capture command (located i
 * `--fork`                                                                                                                         
 * `--stealth`           
 
-**NOTE**: Use the `--devices` argument to see a list of available attached camera devices (mac only)  
+**NOTE**: Use the `--devices` argument to see a list of available attached camera devices (mac only). On linux you could use `v4l2-ctl --list-devices` to get a list of cameras.
 
 ---
 
