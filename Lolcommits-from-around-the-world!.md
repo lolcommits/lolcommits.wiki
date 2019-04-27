@@ -1,4 +1,4 @@
-I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or inline them directly in the wiki here.
+I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inline them directly in the wiki here.
 
 <img width='320' height='240' src='https://github.com/tooluser/lolcommits-glitch/blob/master/assets/images/ab409ebe370.jpg' title="Added display frame info"/> &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/1hQMRhI.jpg' title="Added display frame info"/> &nbsp;
@@ -119,7 +119,12 @@ I'd love to see some amusing lolcommits.  Link to your favorite lolcommits or in
 <img width='320' height='240' src="https://i.imgur.com/xyyznyO.jpg" />
 &nbsp;
 
-## Timelapses
+---
+
+## Timelapse
+
+Click to view videos.
+
 [![6 months of coding](https://img.youtube.com/vi/kn94pYkgyJ0/0.jpg)](https://www.youtube.com/watch?v=kn94pYkgyJ0)
 &nbsp;
 [![5 years of coding](https://img.youtube.com/vi/zOGl2-EROqk/0.jpg)](https://www.youtube.com/watch?v=zOGl2-EROqk)
