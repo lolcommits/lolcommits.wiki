@@ -53,15 +53,11 @@ I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inl
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/r9aIA.jpg" />
 &nbsp;
-<img width='320' height='240' src="https://s3.amazonaws.com/uploads.hipchat.com/16434/66336/oxok3easkhiejy9/e18d681d819.jpg" />
-&nbsp;
 <img width='320' height='240' src="http://i.imgur.com/ApP5Q.jpg"/>
 &nbsp;
 <img width='320' height='240' src="https://s3.amazonaws.com/bnlng/static/21d9321095c.jpg"/>
 &nbsp;
 <img width='320' height='240' src="http://f.cl.ly/items/0i2P1A1S1h171N1T0f0C/4bd10ebb966.jpg" />
-&nbsp;
-<img width='320' height='240' src="https://s3.amazonaws.com/uploads.hipchat.com/15359/101261/2jvlw7ovrjbbo52/368d5d76d0a.jpg"/>
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/plye1.jpg" />
 &nbsp;
@@ -88,9 +84,6 @@ I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inl
 <img width='320' height='240' src='http://i.imgur.com/UlcopT1.jpg' />
 &nbsp;
 <img width='320' height='240' src='http://i.imgur.com/jEcvQPI.jpg' />
-&nbsp;
-<a href="http://www.flickr.com/photos/ryankanno/sets/72157633409064236/"><img width='320' height='240' src='http://farm9.staticflickr.com/8261/8704703030_eec08a44c9_o.jpg' /></a>
-<img width='320' height='240' src='https://dl.dropboxusercontent.com/u/19285743/38b898bb361.jpg' />
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/XTUAd7t.jpg?1" />
 &nbsp;
