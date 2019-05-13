@@ -17,8 +17,6 @@ I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inl
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/IVPdK.jpg" />
 &nbsp;
-<img width='320' height='240' src='https://github-camo.global.ssl.fastly.net/5ecd9dba185283d019e23d241ac3cb26bc9bf4a5/687474703a2f2f63646e322e7573612e6275676c65626c6f67732e636f6d2f626c6f67732f3030302f3030302f3030332f64653065623961613639352e676966' />
-&nbsp;
 <img width='320' height='240' src="http://f.cl.ly/items/0y3I3F3x0W1O1S1r0A2g/f1fbe1d2c15.jpg" />
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/AXi8O.jpg" />
@@ -114,7 +112,7 @@ I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inl
 
 ---
 
-## Timelapse
+## Timelapses
 
 Click to view videos.
 
