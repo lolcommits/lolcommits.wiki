@@ -55,6 +55,8 @@ I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inl
 &nbsp;
 <img width='320' height='240' src="https://s3.amazonaws.com/bnlng/static/21d9321095c.jpg"/>
 &nbsp;
+<img width='320' height='240' src="http://cdn2.usa.bugleblogs.com/blogs/000/000/003/de0eb9aa695.gif" />
+&nbsp;
 <img width='320' height='240' src="http://f.cl.ly/items/0i2P1A1S1h171N1T0f0C/4bd10ebb966.jpg" />
 &nbsp;
 <img width='320' height='240' src="http://i.imgur.com/plye1.jpg" />
@@ -108,7 +110,6 @@ I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inl
 <img width='320' height='240' src="https://img.youtube.com/vi/52Iej1EhMYw/0.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://i.imgur.com/xyyznyO.jpg" />
-&nbsp;
 
 ---
 
