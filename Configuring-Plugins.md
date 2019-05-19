@@ -32,7 +32,6 @@ Follow [this guide](https://github.com/lolcommits/lolcommits-sample_plugin#devel
 * [twitter](https://github.com/lolcommits/lolcommits-twitter)
 * [slack](https://github.com/lolcommits/lolcommits-slack)
 * [tumblr](https://github.com/lolcommits/lolcommits-tumblr)
-* [hipchat](https://github.com/lolcommits/lolcommits-hipchat)
 * [yammer](https://github.com/lolcommits/lolcommits-yammer)
 * [flowdock](https://github.com/lolcommits/lolcommits-flowdock)
 * [protonet](https://github.com/lolcommits/lolcommits-protonet)
