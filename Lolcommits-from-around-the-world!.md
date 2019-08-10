@@ -110,6 +110,8 @@ I'd love to see some amusing lolcommits. Link to your favorite lolcommits or inl
 <img width='320' height='240' src="https://img.youtube.com/vi/52Iej1EhMYw/0.jpg" />
 &nbsp;
 <img width='320' height='240' src="https://i.imgur.com/xyyznyO.jpg" />
+&nbsp;
+<img width='320' height='240' src="https://i.imgur.com/2Rtoa7q.jpg" />
 
 ---
 
