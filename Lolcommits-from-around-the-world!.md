@@ -121,3 +121,5 @@ Click to view videos.
 [![6 months of coding](https://img.youtube.com/vi/kn94pYkgyJ0/0.jpg)](https://www.youtube.com/watch?v=kn94pYkgyJ0)
 &nbsp;
 [![5 years of coding](https://img.youtube.com/vi/zOGl2-EROqk/0.jpg)](https://www.youtube.com/watch?v=zOGl2-EROqk)
+&nbsp;
+[![3 weeks of coding](https://img.youtube.com/vi/EBkNgrJ4LIk/0.jpg)](https://www.youtube.com/watch?v=EBkNgrJ4LIk)
