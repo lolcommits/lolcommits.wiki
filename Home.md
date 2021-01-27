@@ -9,6 +9,7 @@ Welcome to the lolcommits wiki!  Click the links below to jump to a topic.
 
 * [[Installing on Linux]]
 * [[Installing on Windows]]
+* [[Failures on WSL (Windows Subsystem for Linux)]]
 * [[Enabling Lolcommits for all your Git Repositories]]
 
 ### Configuration
