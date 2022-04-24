@@ -35,6 +35,7 @@ Follow [this guide](https://github.com/lolcommits/lolcommits-sample_plugin#devel
 * [yammer](https://github.com/lolcommits/lolcommits-yammer)
 * [flowdock](https://github.com/lolcommits/lolcommits-flowdock)
 * [protonet](https://github.com/lolcommits/lolcommits-protonet)
+* [discord](https://github.com/theY4Kman/lolcommits-discord)
 
 #### Image Manipulation
 * [lolglitch](https://github.com/tooluser/lolcommits-glitch) - Glitch it up, yo.
