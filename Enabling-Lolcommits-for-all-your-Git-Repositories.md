@@ -16,4 +16,4 @@ The template and post-commit hook will be applied to existing repos (and any new
 
 We prefer to use git templates to achieve this (it's what they are there for). They provide a standard cross-platform way to apply default hooks across multiple repos, and we don't want to reinvent that within the lolcommits gem.
 
-You could also check out [this shell script](https://github.com/syk0saje/lallcommits) which will enable lolcommits on all git repos within a specific directory.
+You could also check out [this shell script](https://gitlab.com/syk0saje/lallcommits) which will enable lolcommits on all git repos within a specific directory.
